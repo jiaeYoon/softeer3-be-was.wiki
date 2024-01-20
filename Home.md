@@ -5,5 +5,5 @@
 <br> 
 
 ### HTTP
-[📙 GET과 동작과정](https://github.com/jiaeYoon/softeer3-be-was/wiki/HTTP-%7C-GET)
+[📙 GET과 동작과정](https://github.com/jiaeYoon/softeer3-be-was/wiki/HTTP-%7C-GET)   
 [📙 HTTP Response와 MIME Type](https://github.com/jiaeYoon/softeer3-be-was/wiki/HTTP-%7C-HTTP-Response%EC%99%80-MIME-Type)
